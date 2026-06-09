@@ -50,10 +50,8 @@ export default function Navbar() {
       */}
       <nav className="fixed top-0 inset-x-0 h-24 bg-white text-gray-800 z-[999] shadow-sm border-b border-gray-100 backdrop-blur-md flex items-center justify-between px-6 select-none">
         
-        {/* Left Segment: Stable Corporate Brand Identity */}
         <Link href="/" className="flex items-center gap-4 group shrink-0">
           <div className="relative h-24 w-36 flex items-center justify-center overflow-hidden">
-            {!imgError ? (
               <Image 
                 src="/finale_NaysaEx_Logo.png" 
                 alt="Naysa Emblem" 
@@ -64,9 +62,6 @@ export default function Navbar() {
                 onError={() => setImgError(true)}
                 priority
               />
-            ) : (
-              <span className="text-4xl font-serif font-bold tracking-tight text-[#B38F4F]">NEH</span>
-            )}
           </div>
           <div className="h-12 w-[1px] bg-gray-300"></div>
           <div className="flex flex-col justify-center">
