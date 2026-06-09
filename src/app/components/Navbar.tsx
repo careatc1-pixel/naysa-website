@@ -53,7 +53,7 @@ export default function Navbar() {
         <Link href="/" className="flex items-center gap-4 group shrink-0">
           <div className="relative h-24 w-36 flex items-center justify-center overflow-hidden">
               <Image 
-                src="/finale_NaysaEx_Logo.png" 
+               src="/logo.png"
                 alt="Naysa Emblem" 
                 width={144} 
                 height={115}
