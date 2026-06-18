@@ -45,17 +45,17 @@ export default function Hero() {
         {/* Core Branding Typography Panel */}
         <div className="space-y-4 max-w-4xl">
           {/* Changed from italic cursive serif to match your corporate bold logo typography */}
-          <h1 className="font-sans text-5xl md:text-7xl font-black text-white tracking-[0.25em] uppercase leading-none drop-shadow-lg select-none">
+          <h1 className="font-serif text-5xl md:text-7xl font-black text-white tracking-[0.25em] uppercase leading-none drop-shadow-lg select-none">
             Naysa
           </h1>
           
-          <h2 className="font-sans text-xs md:text-sm font-black tracking-[0.4em] text-[#FAF9F5] uppercase opacity-90 drop-shadow-sm pt-2">
+          <h2 className="font-serif text-xs md:text-sm font-black tracking-[0.4em] text-[#FAF9F5] uppercase opacity-90 drop-shadow-sm pt-2">
             Excursions & Hospitality
           </h2>
           
           {/* Refined Descriptive Brand Statement */}
-          <p className="font-sans text-gray-200/90 text-xs md:text-sm font-light leading-relaxed max-w-xl mx-auto pt-4 tracking-wide">
-            At Naysa, we specialize in orchestrating seamless corporate event systems, elite medical logistics, and bespoke luxury holiday modules customized to elevate your global travel standards.
+          <p className="font-serif text-gray-200/90 text-xs md:text-sm font-light leading-relaxed max-w-xl mx-auto pt-4 tracking-wide">
+            At Naysa, We are pleased to introduce ourselves as a comprehensive hospitality and travel management company, offering end-to-end solutions tailored to corporate, institutional, and social requirements. With extensive industry experience and a client-focused approach, we strive to deliver seamless services with professionalism, efficiency, and attention to detail.
           </p>
         </div>
 
@@ -68,8 +68,8 @@ export default function Hero() {
               <Star size={20} fill="#B38F4F" />
             </div>
             <div>
-              <div className="font-sans text-lg font-black text-white leading-none">5.0</div>
-              <div className="font-sans text-[10px] text-gray-300 uppercase tracking-widest font-bold mt-1">(20 Decades in service)</div>
+              <div className="font-serif text-lg font-black text-white leading-none">4.9</div>
+              <div className="font-serif text-[10px] text-gray-300 uppercase tracking-widest font-bold mt-1">(2 Decades in service)</div>
               <div className="text-[9px] text-[#B38F4F] font-medium tracking-tight mt-0.5">Corporate & Hospitality Solutions</div>
             </div>
           </div>
@@ -91,8 +91,8 @@ export default function Hero() {
               ))}
             </div>
             <div>
-              <div className="font-sans text-sm font-black text-white tracking-wide uppercase">5K+ Satisfied</div>
-              <div className="font-sans text-[9px] text-gray-400 font-medium tracking-wider mt-0.5">Verified Corporate Journeys</div>
+              <div className="font-serif text-sm font-black text-white tracking-wide uppercase">Our setisfied Clients</div>
+              <div className="font-serif text-[9px] text-gray-400 font-medium tracking-wider mt-0.5">Verified Corporate Journeys</div>
             </div>
           </div>
 

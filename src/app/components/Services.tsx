@@ -1,6 +1,6 @@
 'use client';
 import React, { useState } from 'react';
-import { Hotel, Briefcase, PlusCircle, Compass, ShieldCheck, Star, MapPin, Search, X, User, Mail, Phone, Users, Hospital } from 'lucide-react';
+import { Hotel, Briefcase, Plane, Compass, ShieldCheck, Star, MapPin, Search, X, User, Mail, Phone, Users, Hospital } from 'lucide-react';
 import Link from 'next/link';
 
 const destinationCategories = {
@@ -63,7 +63,7 @@ export default function Services() {
   };
 
   return (
-    <div className="bg-white font-sans antialiased text-gray-800 relative">
+    <div className="bg-white font-serif antialiased text-gray-800 relative">
       
       {/* SECTION 1: WHO WE ARE */}
       <section id="about" className="py-24 max-w-4xl mx-auto px-6 text-center border-b border-gray-100">
@@ -94,27 +94,19 @@ export default function Services() {
 
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
             {[
-              { icon: Hotel, title: "Hotel Bookings", desc: "Discover opulent palace retreats and luxury stays.", link: null },
-              { icon: Briefcase, title: "Corporate Offsite", desc: "Elevate your corporate blueprints with smart logistics.", link: null },
-              { icon: Hospital, title: "Medical Tourism", desc: "Seamless domestic medical travel with elite executive concierge logistics.", link: "/medical-tourism" },
-              { icon: Compass, title: "Limousine Service", desc: "Bespoke chauffeured transit networks at your disposal.", link: null },
-              { icon: ShieldCheck, title: "Holiday Packages", desc: "Embrace curated exotic vacations engineered flawlessly.", link: null }
+              { icon: Hotel, title: "Hotel Bookings", desc: "Discover opulent palace retreats and luxury stays." },
+              { icon: Briefcase, title: "Corporate Offsite", desc: "Elevate your corporate blueprints with smart logistics." },
+              { icon: Hospital, title: "Medical tourism", desc: "Medical tourism is the practice of traveling across international borders to receive medical treatment. Patients often travel to seek affordable procedures, access advanced treatments, or bypass long wait times in their home countries." },
+              { icon: Compass, title: "Limousine Service", desc: "Bespoke chauffeured transit networks at your disposal." },
+              { icon: ShieldCheck, title: "Holiday Packages", desc: "Embrace curated exotic vacations engineered flawlessly." }
             ].map((item, idx) => {
               const Icon = item.icon;
-              const CardContent = (
-                <div className="bg-white border-t-4 border-[#B38F4F] p-6 rounded-b-xl shadow-sm text-center flex flex-col items-center group hover:shadow-md transition-all h-full">
+              return (
+                <div key={idx} className="bg-white border-t-4 border-[#B38F4F] p-6 rounded-b-xl shadow-sm text-center flex flex-col items-center group hover:shadow-md transition-all">
                   <div className="text-[#B38F4F] mb-4 group-hover:scale-110 transition-transform"><Icon size={28} /></div>
                   <h4 className="font-serif font-bold text-sm uppercase tracking-wider text-[#0A192F] mb-2">{item.title}</h4>
                   <p className="text-xs text-gray-500 font-light leading-relaxed">{item.desc}</p>
                 </div>
-              );
-
-              return item.link ? (
-                <Link key={idx} href={item.link} className="block cursor-pointer">
-                  {CardContent}
-                </Link>
-              ) : (
-                <div key={idx}>{CardContent}</div>
               );
             })}
           </div>
@@ -286,7 +278,7 @@ export default function Services() {
               </p>
             </div>
 
-            {/* Live Parameter Summary Data Box */}
+            {/* Live Parameter Summary Data Chip Box */}
             <div className="bg-black/20 border border-white/10 rounded-xl p-3.5 mb-6 text-xs space-y-1.5 backdrop-blur-sm">
               <div className="text-[9px] uppercase font-black tracking-wider text-[#B38F4F]">Selected Itinerary Details</div>
               <div className="grid grid-cols-2 gap-2 text-gray-200">
@@ -428,7 +420,7 @@ export default function Services() {
             <label className="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1">Query Description</label>
             <textarea rows={4} className="w-full border border-gray-200 p-3 rounded-lg text-sm focus:outline-none focus:border-[#B38F4F] bg-gray-50 text-black" placeholder="Describe your operational requirement..."></textarea>
           </div>
-          <button type="submit" className="w-full bg-[#0A192F] hover:bg-[#B38F4F] text-white font-bold text-xs uppercase tracking-widest py-4 rounded-xl transition-colors shadow-md">
+          <button type="submit" className="w-full bg-[#0A192F] hover:bg-[#B38F4F] text-white font-bold text-xs uppercase tracking-widest py-4 rounded-lg transition-colors shadow-md">
             Submit Consultation Request
           </button>
         </form>

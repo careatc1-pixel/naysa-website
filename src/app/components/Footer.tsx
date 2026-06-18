@@ -5,13 +5,13 @@ import { Instagram, Linkedin, Twitter, Globe, MapPin, Phone, Mail } from 'lucide
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0A192F] text-gray-400 font-sans border-t border-white/10 pt-16 pb-8 px-6">
+    <footer className="bg-[#0A192F] text-gray-400 font-serif border-t border-white/10 pt-16 pb-8 px-6">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
         
         {/* Column 1: Brand Essence (4 Columns) */}
         <div className="md:col-span-4 space-y-4 text-left">
           <h3 className="text-2xl font-serif font-bold tracking-widest text-white uppercase">
-            Naysa
+            Naysa Excursions & Hospitality
           </h3>
           <p className="text-xs md:text-sm font-light text-gray-400 leading-relaxed max-w-sm">
             Your trusted corporate channel delivering elite institutional hospitality mapping, high-tier MICE events management, and bespoke ground logistics globally.
@@ -71,7 +71,7 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-2.5">
               <Mail size={14} className="text-[#B38F4F] shrink-0" />
-              <a href="mailto:himanshu@naysaexcursions.com" className="text-gray-300 hover:text-[#B38F4F] transition-colors">himanshu@naysaexcursions.com</a>
+              <a href="mailto:hthakkar@naysaexcursions.com" className="text-gray-300 hover:text-[#B38F4F] transition-colors">hthakkar@naysaexcursions.com</a>
             </div>
           </div>
         </div>

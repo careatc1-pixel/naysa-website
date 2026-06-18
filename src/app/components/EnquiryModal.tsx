@@ -65,7 +65,7 @@ export default function Navbar() {
           </div>
           <div className="h-12 w-[1px] bg-gray-300"></div>
           <div className="flex flex-col justify-center">
-            <span className="text-2xl font-sans font-black text-[#0A192F] tracking-wider uppercase leading-none">Naysa</span>
+            <span className="text-2xl font-serif font-black text-[#0A192F] tracking-wider uppercase leading-none">Naysa</span>
             <span className="text-gray-900 font-black text-[13px] tracking-[0.05em] uppercase mt-1.5 whitespace-nowrap block">
               Excursion & Hospitality
             </span>
